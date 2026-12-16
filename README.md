@@ -117,10 +117,10 @@ This project uses the following notable open-source libraries:
 
 ```latex
 @mastersthesis{dethloff2026wasmocular,
-  title     = "Creating an Ubiquitous Platform for Mining and Visualizing Software Repositories Using WebAssembly in the Browser",
+  title     = "Browser-Local Mining of Software Repositories: Design and Evaluation of a WebAssembly-Based Approach",
   author    = "Christoph Dethloff",
-  date      = "",
+  year      = "2026",
   school    = "Vienna University of Technology, Austria",
-  url       = ""
+  url       = "https://doi.org/10.34726/hss.2026.145014"
 }
 ```
